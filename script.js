@@ -5,9 +5,9 @@
   3) Verify your university, degree, dates and course list before publishing.
 */
 const PROFILE = {
-  name: "Your Name",
-  email: "your.email@example.com",
-  github: "https://github.com/",
+  name: "MAROUF ZAKARYA",
+  email: "zakaryamarouf0@gmai.com",
+ github: "https://github.com/zakarya-mar",
   location: "Algeria"
 };
 
