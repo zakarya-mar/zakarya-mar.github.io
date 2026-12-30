@@ -6,7 +6,7 @@
 */
 const PROFILE = {
   name: "MAROUF ZAKARYA",
-  email: "zakaryamarouf0@gmai.com",
+  email: "zakaryamarouf0@gmail.com",
  github: "https://github.com/zakarya-mar",
   location: "Algeria"
 };
